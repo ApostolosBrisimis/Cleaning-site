@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Καθαρισμοί Airbnb | Βρες αξιόπιστη καθαρίστρια</title>
+  <meta name="description" content="Βρες αξιόπιστη καθαρίστρια για Airbnb ή βραχυχρόνια μίσθωση. Συμπλήρωσε τη φόρμα και θα επικοινωνήσουμε μαζί σου σύντομα." />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #166534;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 44px;
+      line-height: 1.1;
+      margin: 0 0 16px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #4b5563;
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+
+    .benefits {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .benefits li {
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 24px;
+    }
+
+    .card p {
+      margin-top: 0;
+      color: #6b7280;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      font-size: 15px;
+      background: #fff;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    button {
+      background: #16a34a;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #15803d;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #6b7280;
+      margin-top: 10px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 24px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        min-height: auto;
+        padding: 32px 0;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="container grid">
+      <section>
+        <div class="badge">Καθαρισμοί για Airbnb & βραχυχρόνια μίσθωση</div>
+        <h1>Βρες αξιόπιστη καθαρίστρια για το Airbnb σου</h1>
+        <p class="subtitle">
+          Συμπλήρωσε τη φόρμα και θα επικοινωνήσουμε μαζί σου για να σε συνδέσουμε με διαθέσιμο επαγγελματία καθαρισμού στην περιοχή σου.
+        </p>
+
+        <ul class="benefits">
+          <li>✅ Για διαμερίσματα και κατοικίες βραχυχρόνιας μίσθωσης</li>
+          <li>✅ Γρήγορη επικοινωνία</li>
+          <li>✅ Διαθέσιμο σε Αθήνα, Θεσσαλονίκη και άλλες περιοχές</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Ζήτησε προσφορά</h2>
+        <p>Άφησε τα στοιχεία σου και θα σε καλέσουμε σύντομα.</p>
+
+        <form action="https://formspree.io/f/your-id" method="POST">
+          <div>
+            <label for="name">Ονοματεπώνυμο</label>
+            <input id="name" type="text" name="name" placeholder="Π.χ. Γιώργος Παπαδόπουλος" required />
+          </div>
+
+          <div>
+            <label for="phone">Τηλέφωνο</label>
+            <input id="phone" type="tel" name="phone" placeholder="Π.χ. 69XXXXXXXX" required />
+          </div>
+
+          <div>
+            <label for="city">Περιοχή</label>
+            <select id="city" name="city" required>
+              <option value="">Επίλεξε περιοχή</option>
+              <option>Αθήνα</option>
+              <option>Θεσσαλονίκη</option>
+              <option>Πειραιάς</option>
+              <option>Ηράκλειο</option>
+              <option>Πάτρα</option>
+              <option>Άλλη περιοχή</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="property-type">Τύπος ακινήτου</label>
+            <select id="property-type" name="property_type" required>
+              <option value="">Επίλεξε τύπο</option>
+              <option>Studio</option>
+              <option>Διαμέρισμα</option>
+              <option>Μονοκατοικία</option>
+              <option>Άλλο</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="frequency">Συχνότητα</label>
+            <select id="frequency" name="frequency" required>
+              <option value="">Επίλεξε συχνότητα</option>
+              <option>1 φορά</option>
+              <option>Εβδομαδιαία</option>
+              <option>Συχνές αλλαγές επισκεπτών</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="details">Λεπτομέρειες</label>
+            <textarea id="details" name="details" placeholder="Γράψε λίγες λεπτομέρειες για το ακίνητο ή την ανάγκη σου"></textarea>
+          </div>
+
+          <button type="submit">Βρες καθαρίστρια</button>
+        </form>
+
+        <div class="note">
+          Αντικατάστησε το <strong>your-id</strong> με το Formspree form ID σου για να λαμβάνεις αιτήματα.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © 2026 Καθαρισμοί Airbnb Ελλάδας
+  </footer>
+</body>
+</html>
